@@ -1,0 +1,6 @@
+{
+  "name": "FPL xG & xGC Fixture Difficulty Ratings",
+  "description": "Defensive and Offensive Fixture Difficulty Ratings for Premier League (FPL) and UEFA Champions League (UCL Fantasy) calculated using FotMob team xG/xGC stats, fixtures, and Best Attackers rating and point projection model.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
